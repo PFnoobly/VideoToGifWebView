@@ -2,6 +2,8 @@
 
 基于 **.NET Framework 4.8 + WebView2** 的本地视频转 GIF 工具。后端改为 C#，直接调用工作区现有的静态 GPL `ffmpeg.exe`，不再打包 Node.js，也不再启动本地 Node 服务。
 
+**需要注意Github不允许上传超过25Mb的文件，需要手动下载FFMPEG或者使用精简版FFMPEG**
+
 ![FrameGIF 主界面](docs/screenshot.png)
 
 ![导出结果](docs/result.png)
@@ -55,7 +57,7 @@ FrameGIF.exe                  WinForms 外壳 + WebView2
 launcher/Launcher.cs         原生窗口、WebView2、下载/复制/打开目录
 launcher/Backend.cs          C# HttpListener、导入、FFmpeg 估算/导出、SSE
 dist/                        React 构建产物
-ffmpeg.exe                   静态 GPL FFmpeg（需要注意Github不允许上传超过25Mb的文件，需要手动下载）
+ffmpeg.exe                   静态 GPL FFmpeg（注意Github不允许上传超过25Mb的文件，需要手动下载）
 Microsoft.Web.WebView2.*.dll WebView2 SDK
 WebView2Loader.dll           WebView2 x64 加载器
 ```
