@@ -92,3 +92,5 @@ powershell -ExecutionPolicy Bypass -File tools/build-launcher.ps1
 ## 说明
 
 FFmpeg 为 Static GPL 构建，遵循其原始 GPL 许可；本工具不修改、不重编译 FFmpeg，仅通过命令行调用。界面代码使用 React + Vite，桌面外壳为 WinForms + WebView2，后端为 C#。
+
+本项目为DSH全程vibe coding的纯AI项目。
