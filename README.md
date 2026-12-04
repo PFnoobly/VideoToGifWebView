@@ -2,7 +2,7 @@
 
 基于 **.NET Framework 4.8 + WebView2** 的本地视频转 GIF 工具。后端改为 C#，直接调用工作区现有的静态 GPL `ffmpeg.exe`，不再打包 Node.js，也不再启动本地 Node 服务。
 
-**需要注意Github不允许上传超过25Mb的文件，需要手动下载FFMPEG或者使用精简版FFMPEG**
+**需要注意Github不允许上传超过25Mb的文件，需要手动下载ffmpeg**
 https://www.ffmpeg.org/download.html
 
 下载后的ffmpeg.exe直接放至根目录即可，参考架构部分
