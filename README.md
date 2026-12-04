@@ -5,6 +5,8 @@
 **需要注意Github不允许上传超过25Mb的文件，需要手动下载FFMPEG或者使用精简版FFMPEG**
 https://www.ffmpeg.org/download.html
 
+下载后的ffmpeg.exe直接放至根目录即可，参考架构部分
+
 ![FrameGIF 主界面](docs/screenshot.png)
 
 ![导出结果](docs/result.png)
