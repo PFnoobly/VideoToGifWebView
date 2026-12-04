@@ -6,14 +6,6 @@
 
 ![导出结果](docs/result.png)
 
-## 主要变化
-
-- 移除 `runtime/node.exe`，程序体积主要只剩 FFmpeg
-- 后端使用 C# `HttpListener`，不再依赖 Node
-- 界面继续使用 React + WebView2，功能与上一版一致
-- FFmpeg 使用当前目录中的原版本，没有修改或重新编译
-- 当前程序目录约 **162 MB**，其中 `ffmpeg.exe` 约 161 MB
-
 ## 快速开始
 
 双击 `FrameGIF.exe`，或使用 `start.bat`。
@@ -63,7 +55,7 @@ FrameGIF.exe                  WinForms 外壳 + WebView2
 launcher/Launcher.cs         原生窗口、WebView2、下载/复制/打开目录
 launcher/Backend.cs          C# HttpListener、导入、FFmpeg 估算/导出、SSE
 dist/                        React 构建产物
-ffmpeg.exe                   静态 GPL FFmpeg（当前版本）
+ffmpeg.exe                   静态 GPL FFmpeg（需要注意Github不允许上传超过25Mb的文件，需要手动下载）
 Microsoft.Web.WebView2.*.dll WebView2 SDK
 WebView2Loader.dll           WebView2 x64 加载器
 ```
@@ -92,16 +84,6 @@ powershell -ExecutionPolicy Bypass -File tools/build-launcher.ps1
 ```
 
 前端 `dist/` 已包含在目录中；如需重新构建 React 界面，可在原工程或具备 Node 的开发环境构建后覆盖 `dist/`。
-
-## 排错
-
-- **双击 exe 没反应**：查看 `data/launcher.log`
-- **提示 WebView2 初始化失败**：安装 Microsoft Edge WebView2 Runtime
-- **SmartScreen 拦截**：选择“更多信息 → 仍要运行”
-- **界面一直显示“正在准备界面”**：查看 `data/launcher.log`，程序最多重试 3 次
-- **提示 FFmpeg 未找到**：确认 `ffmpeg.exe` 在程序根目录
-- **保存到桌面提示没有权限**：这是 Windows 受控文件夹访问或目录权限问题，请在 Windows 安全中心允许 `FrameGIF.exe`，或改存到 `D:\` 等其他目录
-- **打开文件夹报 explorer.exe 错误**：新版通过 Windows Shell COM 打开目录，不再启动新的 Explorer 进程
 
 ## 说明
 
