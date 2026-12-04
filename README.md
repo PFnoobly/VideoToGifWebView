@@ -2,11 +2,6 @@
 
 基于 **.NET Framework 4.8 + WebView2** 的本地视频转 GIF 工具。后端改为 C#，直接调用工作区现有的静态 GPL `ffmpeg.exe`，不再打包 Node.js，也不再启动本地 Node 服务。
 
-**需要注意Github不允许上传超过25Mb的文件，需要手动下载ffmpeg**
-https://www.ffmpeg.org/download.html
-
-下载后的ffmpeg.exe直接放至根目录即可，参考架构部分
-
 ![FrameGIF 主界面](docs/screenshot.png)
 
 ![导出结果](docs/result.png)
@@ -20,6 +15,10 @@ https://www.ffmpeg.org/download.html
 - 64 位 Windows 10/11
 - .NET Framework 4.8（Windows 10 1903+ / Windows 11 通常自带）
 - Microsoft Edge WebView2 Runtime（Win11 通常自带，Win10 多数已随 Edge 安装）
+- **需要注意Github不允许上传超过25Mb的文件，需要手动下载ffmpeg**
+https://www.ffmpeg.org/download.html
+
+下载后的ffmpeg.exe直接放至根目录即可，参考架构部分
 
 如果提示 WebView2 Runtime 缺失，安装 Microsoft Edge WebView2 Runtime 后重试。
 
